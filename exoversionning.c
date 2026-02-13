@@ -1,7 +1,8 @@
 #include <stdio.h>
 
 int main() {
-    int x,n,i;
+    int x,n,i,somme=0,cpt=0;
+    float moy,moyimp;
     do{
         printf("Saisir n entiers : ");
         scanf("%d",&n);
@@ -12,7 +13,13 @@ int main() {
             scanf("%d",&x);
         }while(x>0);
         printf("le nombre que tu as saisi est %d\n",x);
+
+    if(x%2==0){
+        somme+=x;
+        cpt++ ;
     }
+    }
+    moy=somme/cpt ;
 
 
     return 0;
