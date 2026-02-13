@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h> //a faire le nombre de nombres impairs
 
 int main() {
     int x,n,i,somme=0,cpt=0;
@@ -20,6 +20,7 @@ int main() {
     }
     }
     moy=somme/cpt ;
+    printf("La moyenne est %f",moy);
 
 
     return 0;
