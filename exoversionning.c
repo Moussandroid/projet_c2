@@ -1,7 +1,7 @@
 #include <stdio.h> //a faire le nombre de nombres impairs
 
 int main() {
-    int x,n,i,somme=0,cpt=0;
+    int x,n,i,somme=0,cpt=0,cptimpair=0;
     float moy,moyimp;
     do{
         printf("Saisir n entiers : ");
@@ -18,9 +18,14 @@ int main() {
         somme+=x;
         cpt++ ;
     }
+    if(x%2!=0){
+        cptimpair++
+    }
     }
     moy=somme/cpt ;
     printf("La moyenne est %f",moy);
+    printf("Le nombre de nombre impair est : %d",moyimp);
+
 
 
     return 0;
